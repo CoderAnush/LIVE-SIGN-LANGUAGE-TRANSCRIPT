@@ -2,6 +2,24 @@
 
 All notable changes to SignVerse AI are documented in this file.
 
+## [0.7.0] — 2026-08-04
+
+### Added
+
+- Phase 6 feature engineering: `signverse.features`
+  - `FeatureEngine` / `FeaturePipeline` / `FeatureRegistry`: `SkeletonGeometry` → `FrameFeatures`
+  - Extractors (hand/pose/face/body/orientation) + symmetry/relative/confidence
+  - Normalization (none/minmax/zscore/scale/length), encoding helpers, selectors
+  - Validator, cache, exporter (JSON/CSV/NumPy; Parquet stub)
+  - Config `configs/features/default.yaml`
+  - CLI: `signverse features {info,compute,validate,export,inspect}`
+  - Docs: `docs/features/`, `docs/phases/phase-6.md`
+
+### Notes
+
+- Static frame features only — no temporal windows or sequence assembly.
+- Downstream ML phases must consume `FrameFeatures` rather than re-deriving features.
+
 ## [0.6.0] — 2026-08-04
 
 ### Added

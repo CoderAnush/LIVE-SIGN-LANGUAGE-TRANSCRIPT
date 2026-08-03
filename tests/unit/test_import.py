@@ -7,7 +7,7 @@ from signverse.ports import interfaces as ports
 
 
 def test_package_version() -> None:
-    assert signverse.__version__ == "0.6.0"
+    assert signverse.__version__ == "0.7.0"
 
 
 def test_ports_are_importable() -> None:

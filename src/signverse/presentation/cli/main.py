@@ -9,6 +9,7 @@ from signverse.application.config import ConfigurationManager
 from signverse.infrastructure.logging import configure_logging, get_logger
 from signverse.presentation.cli.annotations import annotations_app
 from signverse.presentation.cli.datasets import datasets_app
+from signverse.presentation.cli.features import features_app
 from signverse.presentation.cli.geometry import geometry_app
 from signverse.presentation.cli.perception import perception_app
 from signverse.presentation.cli.video import video_app
@@ -24,6 +25,7 @@ app.add_typer(annotations_app, name="annotations")
 app.add_typer(video_app, name="video")
 app.add_typer(perception_app, name="perception")
 app.add_typer(geometry_app, name="geometry")
+app.add_typer(features_app, name="features")
 
 
 @app.command("version")

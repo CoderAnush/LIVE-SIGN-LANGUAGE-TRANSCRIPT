@@ -13,7 +13,7 @@ from signverse.domain.common import ConfigurationError
 
 class AppSettings(BaseModel):
     name: str = "SignVerse AI"
-    version: str = "0.6.0"
+    version: str = "0.7.0"
     environment: str = "development"
 
 

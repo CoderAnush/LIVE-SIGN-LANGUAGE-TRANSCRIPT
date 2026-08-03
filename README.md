@@ -13,26 +13,26 @@ SignVerse AI is a greenfield, industry-oriented platform that converts continuou
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Status](https://img.shields.io/badge/Status-Phase%205%20Geometry-informational)](docs/phases/phase-5.md)
+[![Status](https://img.shields.io/badge/Status-Phase%206%20Features-informational)](docs/phases/phase-6.md)
 [![SSoT](https://img.shields.io/badge/SSoT-idea.md-111111)](idea.md)
 
 ---
 
 ## Current phase
 
-**Phase 5 — Skeletal Geometry Engine (complete)**
+**Phase 6 — Feature Engineering Engine (complete)**
 
-- `HolisticLandmarks` → `SkeletonGeometry` (angles, vectors, distances, orientation)  
-- Handedness mirror, scale normalization, symmetry, validation  
-- CLI: `signverse geometry …`  
-- Docs: [`docs/geometry/`](docs/geometry/README.md) · report: [`docs/phases/phase-5.md`](docs/phases/phase-5.md)
+- `SkeletonGeometry` → `FrameFeatures` (static vectors + schema)  
+- Extractors, normalization, validation, export  
+- CLI: `signverse features …`  
+- Docs: [`docs/features/`](docs/features/README.md) · report: [`docs/phases/phase-6.md`](docs/phases/phase-6.md)
 
-No ML feature vectors, sequences, or temporal kinematics.
+No temporal windows, sequences, or model training.
 
 ```bash
+python -m signverse features info
+python -m signverse features compute -o frame.json --synthetic
 python -m signverse geometry info
-python -m signverse geometry compute -o skeleton.json --synthetic
-python -m signverse perception info
 ```
 
 ---
@@ -98,6 +98,7 @@ See **Part IV** of [`idea.md`](idea.md) for the canonical tree. High level:
 | [`docs/video/`](docs/video/) | Video infrastructure layer |
 | [`docs/perception/`](docs/perception/) | Landmark perception layer |
 | [`docs/geometry/`](docs/geometry/) | Skeletal geometry engine |
+| [`docs/features/`](docs/features/) | Feature engineering layer |
 | [`docs/phases/`](docs/phases/) | Phase reports |
 | [`CHANGELOG.md`](CHANGELOG.md) | Release notes |
 | [`.cursor/SKILLS.md`](.cursor/SKILLS.md) | Cursor agent entry point |

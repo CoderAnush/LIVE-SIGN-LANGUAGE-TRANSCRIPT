@@ -1,0 +1,20 @@
+# SignVerse AI — feature engineering configuration (Phase 6)
+
+features:
+  schema_version: "1.0.0"
+  include_hands: true
+  include_pose: true
+  include_face: true
+  include_body: true
+  include_orientation: true
+  include_symmetry: true
+  include_relative: true
+  include_confidence: true
+  normalization: none
+  minmax_min: 0.0
+  minmax_max: 1.0
+  zscore_eps: 1.0e-8
+  scale_factor: 1.0
+  fill_missing: 0.0
+  cache_enabled: true
+  cache_capacity: 256

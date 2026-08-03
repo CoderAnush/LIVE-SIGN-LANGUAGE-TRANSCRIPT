@@ -60,6 +60,7 @@
 | [phases/phase-3.md](phases/phase-3.md) | Phase 3 Video Infrastructure evidence |
 | [phases/phase-4.md](phases/phase-4.md) | Phase 4 Perception Layer evidence |
 | [phases/phase-5.md](phases/phase-5.md) | Phase 5 Geometry Engine evidence |
+| [phases/phase-6.md](phases/phase-6.md) | Phase 6 Feature Engineering evidence |
 
 ### Datasets
 
@@ -124,6 +125,17 @@
 | [geometry/validation.md](geometry/validation.md) | Validator |
 | [geometry/registry.md](geometry/registry.md) | Registry |
 | [geometry/statistics.md](geometry/statistics.md) | Statistics |
+
+### Features
+
+| Document | Description |
+|----------|-------------|
+| [features/README.md](features/README.md) | Feature engineering index |
+| [features/architecture.md](features/architecture.md) | Layer design |
+| [features/schemas.md](features/schemas.md) | Feature schemas |
+| [features/extractors.md](features/extractors.md) | Extractors |
+| [features/normalization.md](features/normalization.md) | Normalization |
+| [features/validation.md](features/validation.md) | Validation |
 
 ### Research
 
