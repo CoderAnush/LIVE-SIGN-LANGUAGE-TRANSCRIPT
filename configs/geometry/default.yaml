@@ -1,0 +1,13 @@
+# SignVerse AI — geometry configuration (Phase 5)
+
+geometry:
+  schema_version: "1.0.0"
+  compute_hands: true
+  compute_pose: true
+  compute_face: true
+  normalize_scale: true
+  normalize_translation: true
+  mirror_left_to_right_canonical: true
+  angles_in_degrees: true
+  cache_enabled: true
+  cache_capacity: 256

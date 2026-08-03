@@ -14,7 +14,7 @@
 | 2 | Annotation & Dataset Abstraction | **Complete** — [report](phases/phase-2.md) |
 | 3 | Video Processing Infrastructure | **Complete** — [report](phases/phase-3.md) |
 | 4 | Computer Vision Perception Layer | **Complete** — [report](phases/phase-4.md) |
-| 5 | Session Orchestration | Not started |
+| 5 | Skeletal Geometry Engine | **Complete** — [report](phases/phase-5.md) |
 | 6 | REST + WebSocket API | Not started |
 | 7 | Baseline RNN | Not started |
 | 8 | Bi-LSTM | Not started |

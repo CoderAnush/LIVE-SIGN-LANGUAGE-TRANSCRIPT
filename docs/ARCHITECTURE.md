@@ -91,8 +91,10 @@ See `idea.md` §14 / §41. High-signal roots:
 | `src/signverse/annotations/` | Canonical annotation models + adapters (Phase 2) |
 | `src/signverse/video/` | Video read / validate / stream / cache infrastructure (Phase 3) |
 | `src/signverse/perception/` | Landmark perception; MediaPipe isolated (Phase 4) |
+| `src/signverse/geometry/` | Skeletal geometry from landmarks (Phase 5) |
 | `configs/datasets/` | Per-dataset YAML configs |
 | `configs/perception/` | Perception extraction defaults |
+| `configs/geometry/` | Geometry engine defaults |
 | `apps/api` | API process |
 | `apps/web` | React client (later phases) |
 | `configs/` | YAML configuration |

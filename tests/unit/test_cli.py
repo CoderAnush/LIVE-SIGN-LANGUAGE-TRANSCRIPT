@@ -12,7 +12,7 @@ runner = CliRunner()
 def test_cli_version() -> None:
     result = runner.invoke(app, ["version"])
     assert result.exit_code == 0
-    assert result.stdout.strip() == "0.5.0"
+    assert result.stdout.strip() == "0.6.0"
 
 
 def test_cli_health() -> None:

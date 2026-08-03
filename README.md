@@ -13,26 +13,26 @@ SignVerse AI is a greenfield, industry-oriented platform that converts continuou
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Status](https://img.shields.io/badge/Status-Phase%204%20Perception-informational)](docs/phases/phase-4.md)
+[![Status](https://img.shields.io/badge/Status-Phase%205%20Geometry-informational)](docs/phases/phase-5.md)
 [![SSoT](https://img.shields.io/badge/SSoT-idea.md-111111)](idea.md)
 
 ---
 
 ## Current phase
 
-**Phase 4 — Computer Vision Perception Layer (complete)**
+**Phase 5 — Skeletal Geometry Engine (complete)**
 
-- Canonical `HolisticLandmarks` / frame extraction results  
-- MediaPipe adapters isolated (`signverse.perception.mediapipe`); synthetic backend for CI  
-- CLI: `signverse perception …`  
-- Docs: [`docs/perception/`](docs/perception/README.md) · report: [`docs/phases/phase-4.md`](docs/phases/phase-4.md)
+- `HolisticLandmarks` → `SkeletonGeometry` (angles, vectors, distances, orientation)  
+- Handedness mirror, scale normalization, symmetry, validation  
+- CLI: `signverse geometry …`  
+- Docs: [`docs/geometry/`](docs/geometry/README.md) · report: [`docs/phases/phase-5.md`](docs/phases/phase-5.md)
 
-Phases **0–3** remain (foundation, datasets, annotations, video). **No** feature engineering, sequences, or training yet.
+No ML feature vectors, sequences, or temporal kinematics.
 
 ```bash
+python -m signverse geometry info
+python -m signverse geometry compute -o skeleton.json --synthetic
 python -m signverse perception info
-python -m signverse perception extract -o landmarks.json -n 5 -b synthetic
-python -m signverse video list
 ```
 
 ---
@@ -97,6 +97,7 @@ See **Part IV** of [`idea.md`](idea.md) for the canonical tree. High level:
 | [`docs/annotations/`](docs/annotations/) | Canonical annotation layer |
 | [`docs/video/`](docs/video/) | Video infrastructure layer |
 | [`docs/perception/`](docs/perception/) | Landmark perception layer |
+| [`docs/geometry/`](docs/geometry/) | Skeletal geometry engine |
 | [`docs/phases/`](docs/phases/) | Phase reports |
 | [`CHANGELOG.md`](CHANGELOG.md) | Release notes |
 | [`.cursor/SKILLS.md`](.cursor/SKILLS.md) | Cursor agent entry point |

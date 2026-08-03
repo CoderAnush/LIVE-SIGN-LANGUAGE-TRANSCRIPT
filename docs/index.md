@@ -59,6 +59,7 @@
 | [phases/phase-2.md](phases/phase-2.md) | Phase 2 Annotation Layer evidence |
 | [phases/phase-3.md](phases/phase-3.md) | Phase 3 Video Infrastructure evidence |
 | [phases/phase-4.md](phases/phase-4.md) | Phase 4 Perception Layer evidence |
+| [phases/phase-5.md](phases/phase-5.md) | Phase 5 Geometry Engine evidence |
 
 ### Datasets
 
@@ -109,6 +110,20 @@
 | [perception/cache.md](perception/cache.md) | Cache |
 | [perception/registry.md](perception/registry.md) | Registry |
 | [perception/configuration.md](perception/configuration.md) | YAML config |
+
+### Geometry
+
+| Document | Description |
+|----------|-------------|
+| [geometry/README.md](geometry/README.md) | Geometry engine index |
+| [geometry/architecture.md](geometry/architecture.md) | Layer design |
+| [geometry/angles.md](geometry/angles.md) | Joint angles |
+| [geometry/vectors.md](geometry/vectors.md) | Vectors & distances |
+| [geometry/orientation.md](geometry/orientation.md) | Orientation |
+| [geometry/normalization.md](geometry/normalization.md) | Scale/translation |
+| [geometry/validation.md](geometry/validation.md) | Validator |
+| [geometry/registry.md](geometry/registry.md) | Registry |
+| [geometry/statistics.md](geometry/statistics.md) | Statistics |
 
 ### Research
 

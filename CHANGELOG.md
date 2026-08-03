@@ -2,6 +2,23 @@
 
 All notable changes to SignVerse AI are documented in this file.
 
+## [0.6.0] — 2026-08-04
+
+### Added
+
+- Phase 5 skeletal geometry engine: `signverse.geometry`
+  - `GeometryEngine` / `GeometryRegistry`: `HolisticLandmarks` → `SkeletonGeometry`
+  - Calculators: angles, vectors, distances, orientation, handedness, symmetry, static relatives
+  - Normalization (scale / translation), statistics, validator, cache, exporter (JSON/CSV; Parquet stub)
+  - Config `configs/geometry/default.yaml`
+  - CLI: `signverse geometry {info,compute,validate,export,inspect}`
+  - Docs: `docs/geometry/`, phase report `docs/phases/phase-5.md`
+
+### Notes
+
+- Geometry owns all skeletal mathematics for downstream phases.
+- No ML feature vectors, temporal velocity, sequences, or training.
+
 ## [0.5.0] — 2026-08-04
 
 ### Added
