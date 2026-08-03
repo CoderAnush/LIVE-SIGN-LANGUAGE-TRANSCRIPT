@@ -1,0 +1,55 @@
+# configs/datasets — SignVerse AI Phase 1
+# Path values are relative to paths.data_dir (default: data/) unless absolute.
+
+dataset:
+  id: wlasl
+  name: WLASL
+  display_name: "Word-Level American Sign Language (WLASL)"
+  version: "0.1.0"
+  tier: primary
+  language: en
+  languages:
+    - asl
+  source:
+    organization: "University of California / WLASL authors"
+    homepage: "https://dxli94.github.io/WLASL/"
+    download_url: "https://dxli94.github.io/WLASL/"
+    paper_url: "https://arxiv.org/abs/1910.11006"
+    citation: >
+      Li, D., Rodriguez, C., Yu, X., & Li, H. (2020). Word-level Deep Sign
+      Language Recognition from Video: A New Large-scale Dataset and Methods
+      Comparison. WACV.
+  license:
+    name: "See WLASL official release terms"
+    spdx: null
+    url: "https://dxli94.github.io/WLASL/"
+    commercial_use: "restricted"
+    attribution_required: true
+    redistribution: "restricted"
+    notes: >
+      Obtain the dataset only from the official project channels. Confirm
+      license terms for your use case before training or redistribution.
+
+layout:
+  raw_subdir: raw/wlasl
+  expected_directories:
+    - videos
+  expected_files:
+    - wlasl_v0.3.json
+  annotation_files:
+    - wlasl_v0.3.json
+  optional_files: []
+
+validation:
+  require_raw_root: true
+  require_all_expected_directories: true
+  require_all_expected_files: true
+  require_annotation_files: true
+  detect_duplicate_filenames: true
+  max_duplicate_report: 50
+
+integrity:
+  # Official remote archive checksum is operator-supplied after download.
+  # Leave null until a verified local artifact is registered.
+  archive_sha256: null
+  annotation_sha256: null

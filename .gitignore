@@ -1,0 +1,115 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Tooling / test
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.dmypy.json
+.pytype/
+.hypothesis/
+
+# Editors / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Runtime artifacts (never commit models/data blobs)
+artifacts/*
+!artifacts/.gitkeep
+models/*
+!models/.gitkeep
+
+# Data: keep tree + READMEs; ignore payloads
+data/**
+!data/**/
+!data/**/README.md
+!data/README.md
+
+# Staged downloads/cache/content still ignored via data/** then re-allow only README
+# Extra explicit ignores for common media payloads if un-ignored above
+data/**/*.mp4
+data/**/*.avi
+data/**/*.mov
+data/**/*.zip
+data/**/*.tar
+data/**/*.tar.gz
+data/**/*.7z
+data/**/*.csv
+data/**/*.json
+!data/manifests/**/*.json
+
+
+# ML weights / experiment dumps
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.pb
+*.tflite
+*.ckpt
+*.safetensors
+runs/
+wandb/
+mlruns/
+lightning_logs/
+
+# Node / web (when apps/web is populated)
+node_modules/
+apps/web/dist/
+apps/web/.next/
+apps/web/out/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-error.log*
+
+# Docker / local overrides
+docker-compose.override.yml
+
+# Local install/validation noise
+.venv*/
+pip_out.txt
+pip_err.txt
+install_log.txt
+
+# Jupyter (not used in foundation; ignore if created)
+.ipynb_checkpoints/
+*.ipynb

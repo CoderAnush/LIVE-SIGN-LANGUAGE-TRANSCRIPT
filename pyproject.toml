@@ -1,0 +1,89 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "signverse"
+version = "0.4.0"
+description = "SignVerse AI — Real-Time Continuous Sign Language Transcription Platform"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "SignVerse AI Contributors" }]
+keywords = [
+  "sign-language",
+  "continuous-recognition",
+  "realtime-transcription",
+  "deep-learning",
+  "accessibility",
+]
+classifiers = [
+  "Development Status :: 2 - Pre-Alpha",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "pydantic>=2.6",
+  "PyYAML>=6.0",
+  "typer>=0.12",
+  "rich>=13.7",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "pytest-cov>=4.1",
+  "ruff>=0.3",
+  "mypy>=1.8",
+  "types-PyYAML>=6.0",
+  "httpx>=0.27",
+]
+api = [
+  "fastapi>=0.110",
+  "uvicorn[standard]>=0.27",
+  "httpx>=0.27",
+  "python-multipart>=0.0.9",
+]
+video = [
+  "av>=12.0",
+]
+all = [
+  "signverse[dev,api,video]",
+]
+
+[project.scripts]
+signverse = "signverse.presentation.cli.main:app"
+
+[project.urls]
+Documentation = "https://github.com/CoderAnush/LIVE-SIGN-LANGUAGE-TRANSCRIPT"
+Source = "https://github.com/CoderAnush/LIVE-SIGN-LANGUAGE-TRANSCRIPT"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+signverse = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = false
+warn_return_any = true
+warn_unused_ignores = true
+mypy_path = "src"
+packages = ["signverse"]

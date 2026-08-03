@@ -1,0 +1,44 @@
+dataset:
+  id: autsl
+  name: AUTSL
+  display_name: "AUTSL (Ankara University Turkish Sign Language)"
+  version: "0.1.0"
+  tier: optional
+  language: tr
+  languages:
+    - tid
+  source:
+    organization: "Ankara University / AUTSL authors"
+    homepage: "https://chalearnlap.cvc.uab.cat/dataset/40/description/"
+    download_url: "https://chalearnlap.cvc.uab.cat/dataset/40/description/"
+    paper_url: "https://ieeexplore.ieee.org/document/9187872"
+    citation: >
+      Sincan, O. M., & Keles, H. Y. (2020). AUTSL: A Large Scale Multi-Modal
+      Turkish Sign Language Dataset and Baseline Methods. IEEE Access.
+  license:
+    name: "See ChaLearn / AUTSL distribution terms"
+    spdx: null
+    url: "https://chalearnlap.cvc.uab.cat/dataset/40/description/"
+    commercial_use: "restricted"
+    attribution_required: true
+    redistribution: "restricted"
+    notes: "Register and accept dataset terms via the official distribution portal."
+
+layout:
+  raw_subdir: raw/autsl
+  expected_directories: []
+  expected_files: []
+  annotation_files: []
+  optional_files: []
+
+validation:
+  require_raw_root: true
+  require_all_expected_directories: false
+  require_all_expected_files: false
+  require_annotation_files: false
+  detect_duplicate_filenames: true
+  max_duplicate_report: 50
+
+integrity:
+  archive_sha256: null
+  annotation_sha256: null

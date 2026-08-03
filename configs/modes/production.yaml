@@ -1,0 +1,7 @@
+# Production mode overlay (Phase 0 skeleton)
+app:
+  environment: production
+
+logging:
+  level: INFO
+  json_logs: true

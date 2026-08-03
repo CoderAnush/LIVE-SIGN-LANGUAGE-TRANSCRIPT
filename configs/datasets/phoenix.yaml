@@ -1,0 +1,51 @@
+dataset:
+  id: phoenix
+  name: RWTH-PHOENIX-Weather-2014T
+  display_name: "RWTH-PHOENIX-Weather 2014T"
+  version: "0.1.0"
+  tier: primary
+  language: de
+  languages:
+    - dgs
+  source:
+    organization: "RWTH Aachen University"
+    homepage: "https://www-i6.informatik.rwth-aachen.de/~koller/RWTH-PHOENIX-2014-T/"
+    download_url: "https://www-i6.informatik.rwth-aachen.de/~koller/RWTH-PHOENIX-2014-T/"
+    paper_url: "https://www-i6.informatik.rwth-aachen.de/~koller/RWTH-PHOENIX-2014-T/"
+    citation: >
+      Camgoz, N. C., Hadfield, S., Koller, O., Ney, H., & Bowden, R. (2018).
+      Neural Sign Language Translation. CVPR. (PHOENIX-2014T continuous corpus.)
+  license:
+    name: "See official RWTH-PHOENIX-Weather 2014T distribution terms"
+    spdx: null
+    url: "https://www-i6.informatik.rwth-aachen.de/~koller/RWTH-PHOENIX-2014-T/"
+    commercial_use: "restricted"
+    attribution_required: true
+    redistribution: "restricted"
+    notes: >
+      Request/access the corpus through official channels. Follow academic and
+      redistribution constraints stated by the dataset maintainers.
+
+layout:
+  raw_subdir: raw/phoenix
+  expected_directories:
+    - features
+    - annotations
+  expected_files: []
+  annotation_files:
+    - annotations/manual/PHOENIX-2014-T.train.corpus.csv
+    - annotations/manual/PHOENIX-2014-T.dev.corpus.csv
+    - annotations/manual/PHOENIX-2014-T.test.corpus.csv
+  optional_files: []
+
+validation:
+  require_raw_root: true
+  require_all_expected_directories: true
+  require_all_expected_files: false
+  require_annotation_files: true
+  detect_duplicate_filenames: true
+  max_duplicate_report: 50
+
+integrity:
+  archive_sha256: null
+  annotation_sha256: null

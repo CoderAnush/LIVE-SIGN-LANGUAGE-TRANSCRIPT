@@ -1,0 +1,47 @@
+dataset:
+  id: include
+  name: INCLUDE
+  display_name: "INCLUDE (Indian Sign Language)"
+  version: "0.1.0"
+  tier: primary
+  language: en
+  languages:
+    - isl
+  source:
+    organization: "INCLUDE dataset authors"
+    homepage: "https://zenodo.org/records/4010759"
+    download_url: "https://zenodo.org/records/4010759"
+    paper_url: "https://arxiv.org/abs/2101.02702"
+    citation: >
+      Sridhar, A., et al. (2020). INCLUDE: A Large Scale Dataset for
+      Indian Sign Language Recognition. ACM Multimedia.
+  license:
+    name: "See Zenodo / INCLUDE release terms"
+    spdx: null
+    url: "https://zenodo.org/records/4010759"
+    commercial_use: "restricted"
+    attribution_required: true
+    redistribution: "restricted"
+    notes: >
+      Download only from the official Zenodo record or author-provided mirrors.
+      Respect the license chosen by maintainers for research use.
+
+layout:
+  raw_subdir: raw/include
+  expected_directories:
+    - videos
+  expected_files: []
+  annotation_files: []
+  optional_files: []
+
+validation:
+  require_raw_root: true
+  require_all_expected_directories: true
+  require_all_expected_files: false
+  require_annotation_files: false
+  detect_duplicate_filenames: true
+  max_duplicate_report: 50
+
+integrity:
+  archive_sha256: null
+  annotation_sha256: null

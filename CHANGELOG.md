@@ -1,0 +1,64 @@
+# Changelog
+
+All notable changes to SignVerse AI are documented in this file.
+
+## [0.4.0] — 2026-08-04
+
+### Added
+
+- Phase 3 video infrastructure: `signverse.video` package
+  - Canonical models (`VideoFile`, `VideoMetadata`, `FrameInfo`, index, validation reports, cache entries)
+  - `VideoReader`, `FrameIterator`, `FrameSampler`, `VideoStream`
+  - `VideoRegistry`, `VideoDiscovery`, `VideoLoader`, `VideoValidator`, `VideoCache`, indexing
+  - Pluggable backends: file probe, synthetic (tests), optional PyAV (`signverse[video]`)
+  - Transform interfaces only (`Transform`, `compose`, `IdentityTransform`)
+  - CLI: `signverse video {list,info,validate,metadata,inspect,sample}`
+  - Documentation under `docs/video/`
+  - Phase completion report `docs/phases/phase-3.md`
+
+### Notes
+
+- Future phases must open videos through `VideoRegistry` / `VideoReader` only.
+- No MediaPipe, OpenCV image processing, feature engineering, or training in this release.
+
+## [0.3.0] — 2026-08-03
+
+### Added
+
+- Phase 2 annotation abstraction: `signverse.annotations` package
+  - Canonical models (`VideoAnnotation`, gloss/sentence/frame, metadata, provenance)
+  - Adapters: WLASL, PHOENIX-2014T, INCLUDE, AUTSL, LSA-T
+  - Format parsers (JSON / CSV / TXT / XML)
+  - `AnnotationRegistry`, `AnnotationValidator`, `AnnotationExporter` (JSON/CSV; Parquet stub)
+  - CLI: `signverse annotations {list,info,validate,convert,export}`
+  - Documentation under `docs/annotations/`
+  - Phase completion report `docs/phases/phase-2.md`
+
+### Notes
+
+- Future phases must consume canonical annotation objects only.
+- No MediaPipe, landmark extraction, training, or preprocessing in this release.
+
+## [0.2.0] — 2026-08-03
+
+### Added
+
+- Phase 1 dataset foundation: `signverse.data` package
+  - `DatasetRegistry`, `DatasetValidator`, `DatasetDownloadManager`, `LicenseManager`, `DatasetDiscovery`
+  - Manifest and video metadata schemas (Pydantic)
+  - Dataset YAML configs: WLASL, PHOENIX-2014T, INCLUDE, LSA-T, AUTSL
+  - `data/` tree with documented raw/interim/processed/metadata/manifests/cache/downloads/external layouts
+  - CLI: `signverse datasets {list,info,validate,manifest,status,download}`
+  - Documentation under `docs/datasets/`
+  - Phase completion report `docs/phases/phase-1.md`
+
+### Notes
+
+- Downloads are never automatic; download is framework-only and explicit.
+- No MediaPipe, landmark extraction, training, or preprocessing in this release.
+
+## [0.1.0] — 2026-08-03
+
+### Added
+
+- Phase 0 repository foundation (package layout, config, CLI, API health, CI, idea.md, governance docs)

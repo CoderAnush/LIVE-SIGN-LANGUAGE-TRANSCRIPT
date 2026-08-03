@@ -1,0 +1,33 @@
+# SignVerse AI — default configuration (Phase 0)
+# Authority: idea.md — configs are operational defaults, not architecture overrides.
+
+app:
+  name: SignVerse AI
+  version: "0.4.0"
+  environment: development
+
+logging:
+  level: INFO
+  json_logs: false
+  logger_name: signverse
+
+session:
+  default_privacy_mode: ephemeral
+  default_language_pack: "stub-en-asl"
+
+realtime:
+  # Directional budgets; enforced in later phases
+  max_frame_queue: 64
+  partial_emit_interval_ms: 200
+
+api:
+  host: "0.0.0.0"
+  port: 8000
+  cors_origins:
+    - "http://localhost:3000"
+    - "http://127.0.0.1:3000"
+
+paths:
+  data_dir: data
+  models_dir: models
+  artifacts_dir: artifacts

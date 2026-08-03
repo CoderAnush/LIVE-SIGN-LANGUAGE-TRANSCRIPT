@@ -1,0 +1,44 @@
+dataset:
+  id: lsat
+  name: LSA-T
+  display_name: "LSA-T (Argentine Sign Language, continuous)"
+  version: "0.1.0"
+  tier: optional
+  language: es
+  languages:
+    - lsa
+  source:
+    organization: "LSA-T authors"
+    homepage: "https://github.com/midusi/LSA-T"
+    download_url: "https://github.com/midusi/LSA-T"
+    paper_url: "https://github.com/midusi/LSA-T"
+    citation: >
+      See LSA-T project page / accompanying publication for the canonical
+      citation of the Argentine Sign Language continuous corpus.
+  license:
+    name: "See LSA-T project license"
+    spdx: null
+    url: "https://github.com/midusi/LSA-T"
+    commercial_use: "restricted"
+    attribution_required: true
+    redistribution: "restricted"
+    notes: "Confirm license file in the official repository before commercial use."
+
+layout:
+  raw_subdir: raw/lsat
+  expected_directories: []
+  expected_files: []
+  annotation_files: []
+  optional_files: []
+
+validation:
+  require_raw_root: true
+  require_all_expected_directories: false
+  require_all_expected_files: false
+  require_annotation_files: false
+  detect_duplicate_filenames: true
+  max_duplicate_report: 50
+
+integrity:
+  archive_sha256: null
+  annotation_sha256: null
