@@ -16,25 +16,26 @@
 | 4 | Computer Vision Perception Layer | **Complete** — [report](phases/phase-4.md) |
 | 5 | Skeletal Geometry Engine | **Complete** — [report](phases/phase-5.md) |
 | 6 | Feature Engineering Engine | **Complete** — [report](phases/phase-6.md) |
-| 7 | Baseline RNN | Not started |
-| 8 | Bi-LSTM | Not started |
-| 9 | Attention | Not started |
-| 10 | CTC Decoder | Not started |
-| 11 | Language Model / Grammar | Not started |
-| 12 | Inference ONNX / TensorRT | Not started |
-| 13 | React Web Application | Not started |
-| 14 | Speech Synthesis | Not started |
-| 15 | Database & Authentication | Not started |
-| 16 | MLOps Hardening | Not started |
-| 17 | Monitoring & Logging Hardening | Not started |
-| 18 | Production Deployment (K8s + NGINX) | Not started |
-| 19 | Hardening & v1 Release Readiness | Not started |
+| 7 | Temporal Sequence Engine | **Complete** — [report](phases/phase-7.md) |
+| 8 | Baseline RNN | Not started |
+| 9 | Bi-LSTM | Not started |
+| 10 | Attention | Not started |
+| 11 | CTC Decoder | Not started |
+| 12 | Language Model / Grammar | Not started |
+| 13 | Inference ONNX / TensorRT | Not started |
+| 14 | React Web Application | Not started |
+| 15 | Speech Synthesis | Not started |
+| 16 | Database & Authentication | Not started |
+| 17 | MLOps Hardening | Not started |
+| 18 | Monitoring & Logging Hardening | Not started |
+| 19 | Production Deployment (K8s + NGINX) | Not started |
+| 20 | Hardening & v1 Release Readiness | Not started |
 
 Detailed objectives, files, success and exit criteria: **`idea.md` Phase 0–19 sections**.
 
 ---
 
-## Model path (phases 7–11)
+## Model path (phases 8–12)
 
 Locked Version 1.0 ([ADR-003](adr/ADR-003-bilstm-roadmap.md), [ARCHITECTURE freeze](ARCHITECTURE.md#version-10-architecture-freeze)):
 

@@ -61,6 +61,7 @@
 | [phases/phase-4.md](phases/phase-4.md) | Phase 4 Perception Layer evidence |
 | [phases/phase-5.md](phases/phase-5.md) | Phase 5 Geometry Engine evidence |
 | [phases/phase-6.md](phases/phase-6.md) | Phase 6 Feature Engineering evidence |
+| [phases/phase-7.md](phases/phase-7.md) | Phase 7 Temporal Sequence Engine evidence |
 
 ### Datasets
 
@@ -136,6 +137,17 @@
 | [features/extractors.md](features/extractors.md) | Extractors |
 | [features/normalization.md](features/normalization.md) | Normalization |
 | [features/validation.md](features/validation.md) | Validation |
+
+### Sequences
+
+| Document | Description |
+|----------|-------------|
+| [sequences/README.md](sequences/README.md) | Temporal sequence index |
+| [sequences/architecture.md](sequences/architecture.md) | Layer design |
+| [sequences/builder.md](sequences/builder.md) | Window builder |
+| [sequences/padding.md](sequences/padding.md) | Padding and masks |
+| [sequences/batching.md](sequences/batching.md) | Mini-batching |
+| [sequences/validation.md](sequences/validation.md) | Validation |
 
 ### Research
 

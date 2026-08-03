@@ -95,10 +95,12 @@ See `idea.md` §14 / §41. High-signal roots:
 | `src/signverse/perception/` | Landmark perception; MediaPipe isolated (Phase 4) |
 | `src/signverse/geometry/` | Skeletal geometry from landmarks (Phase 5) |
 | `src/signverse/features/` | Static FrameFeatures engineering (Phase 6) |
+| `src/signverse/sequences/` | Temporal sequences from FrameFeatures (Phase 7) |
 | `configs/datasets/` | Per-dataset YAML configs |
 | `configs/perception/` | Perception extraction defaults |
 | `configs/geometry/` | Geometry engine defaults |
 | `configs/features/` | Feature engineering defaults |
+| `configs/sequences/` | Sequence windowing defaults |
 | `apps/api` | API process |
 | `apps/web` | React client (later phases) |
 | `configs/` | YAML configuration |

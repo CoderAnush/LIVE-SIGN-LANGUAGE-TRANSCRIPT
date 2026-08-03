@@ -2,6 +2,24 @@
 
 All notable changes to SignVerse AI are documented in this file.
 
+## [0.8.0] — 2026-08-04
+
+### Added
+
+- Phase 7 temporal sequence engine: `signverse.sequences`
+  - `SequenceBuilder` / `SequencePipeline` / `SequenceRegistry`: `FrameFeatures` → `TemporalSequence`
+  - Fixed / sliding / variable windows, stride, sequence IDs
+  - Padding, padding/attention/sequence masks, batching, sampling
+  - Validator, cache, exporter (JSON/NumPy; Parquet stub)
+  - Config `configs/sequences/default.yaml`
+  - CLI: `signverse sequences {info,build,validate,inspect,export}`
+  - Docs: `docs/sequences/`, `docs/phases/phase-7.md`
+
+### Notes
+
+- Temporal assembly only — no RNN/LSTM/Attention/CTC or training.
+- Future ML phases must consume `TemporalSequence` rather than re-windowing features.
+
 ## [0.7.0] — 2026-08-04
 
 ### Added

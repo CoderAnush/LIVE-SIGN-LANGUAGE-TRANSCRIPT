@@ -13,26 +13,26 @@ SignVerse AI is a greenfield, industry-oriented platform that converts continuou
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Status](https://img.shields.io/badge/Status-Phase%206%20Features-informational)](docs/phases/phase-6.md)
+[![Status](https://img.shields.io/badge/Status-Phase%207%20Sequences-informational)](docs/phases/phase-7.md)
 [![SSoT](https://img.shields.io/badge/SSoT-idea.md-111111)](idea.md)
 
 ---
 
 ## Current phase
 
-**Phase 6 — Feature Engineering Engine (complete)**
+**Phase 7 — Temporal Sequence Engine (complete)**
 
-- `SkeletonGeometry` → `FrameFeatures` (static vectors + schema)  
-- Extractors, normalization, validation, export  
-- CLI: `signverse features …`  
-- Docs: [`docs/features/`](docs/features/README.md) · report: [`docs/phases/phase-6.md`](docs/phases/phase-6.md)
+- Ordered `FrameFeatures` → `TemporalSequence` / `SequenceBatch`  
+- Windows, padding, masks, sampling, batching, validation, export  
+- CLI: `signverse sequences …`  
+- Docs: [`docs/sequences/`](docs/sequences/README.md) · report: [`docs/phases/phase-7.md`](docs/phases/phase-7.md)
 
-No temporal windows, sequences, or model training.
+No RNN/LSTM training or inference.
 
 ```bash
+python -m signverse sequences info
+python -m signverse sequences build -o seq.json --synthetic
 python -m signverse features info
-python -m signverse features compute -o frame.json --synthetic
-python -m signverse geometry info
 ```
 
 ---
@@ -99,6 +99,7 @@ See **Part IV** of [`idea.md`](idea.md) for the canonical tree. High level:
 | [`docs/perception/`](docs/perception/) | Landmark perception layer |
 | [`docs/geometry/`](docs/geometry/) | Skeletal geometry engine |
 | [`docs/features/`](docs/features/) | Feature engineering layer |
+| [`docs/sequences/`](docs/sequences/) | Temporal sequence engine |
 | [`docs/phases/`](docs/phases/) | Phase reports |
 | [`CHANGELOG.md`](CHANGELOG.md) | Release notes |
 | [`.cursor/SKILLS.md`](.cursor/SKILLS.md) | Cursor agent entry point |
