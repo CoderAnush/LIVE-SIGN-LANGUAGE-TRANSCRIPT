@@ -13,7 +13,7 @@
 | 1 | Dataset Foundation | **Complete** — [report](phases/phase-1.md) |
 | 2 | Annotation & Dataset Abstraction | **Complete** — [report](phases/phase-2.md) |
 | 3 | Video Processing Infrastructure | **Complete** — [report](phases/phase-3.md) |
-| 4 | Sequence Generation & Dataset Toolkit | Not started |
+| 4 | Computer Vision Perception Layer | **Complete** — [report](phases/phase-4.md) |
 | 5 | Session Orchestration | Not started |
 | 6 | REST + WebSocket API | Not started |
 | 7 | Baseline RNN | Not started |

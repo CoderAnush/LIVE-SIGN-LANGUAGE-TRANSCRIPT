@@ -2,6 +2,25 @@
 
 All notable changes to SignVerse AI are documented in this file.
 
+## [0.5.0] — 2026-08-04
+
+### Added
+
+- Phase 4 perception layer: `signverse.perception` package
+  - Canonical landmark models (`HolisticLandmarks`, hands/pose/face, extraction results)
+  - Isolated MediaPipe Holistic/Hands/Pose/Face adapters + synthetic engine
+  - `LandmarkExtractor`, `FrameExtractor`, `BatchExtractor`
+  - `PerceptionRegistry`, YAML config (`configs/perception/default.yaml`), cache, validator, exporter
+  - CLI: `signverse perception {info,extract,validate,export,inspect}`
+  - Documentation under `docs/perception/`
+  - Phase completion report `docs/phases/phase-4.md`
+  - Optional extra: `pip install 'signverse[perception]'`
+
+### Notes
+
+- Future phases must consume canonical landmarks only; never call MediaPipe directly.
+- No feature engineering, sequences, angles, velocities, tensors, or training in this release.
+
 ## [0.4.0] — 2026-08-04
 
 ### Added

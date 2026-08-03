@@ -13,27 +13,26 @@ SignVerse AI is a greenfield, industry-oriented platform that converts continuou
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Status](https://img.shields.io/badge/Status-Phase%203%20Video%20Infrastructure-informational)](docs/phases/phase-3.md)
+[![Status](https://img.shields.io/badge/Status-Phase%204%20Perception-informational)](docs/phases/phase-4.md)
 [![SSoT](https://img.shields.io/badge/SSoT-idea.md-111111)](idea.md)
 
 ---
 
 ## Current phase
 
-**Phase 3 — Video Processing Infrastructure (complete)**
+**Phase 4 — Computer Vision Perception Layer (complete)**
 
-- `VideoRegistry` / `VideoReader` / sample / stream / validate / cache  
-- Structural frame access only (no OpenCV preprocess, no MediaPipe)  
-- CLI: `signverse video …`  
-- Docs: [`docs/video/`](docs/video/README.md) · report: [`docs/phases/phase-3.md`](docs/phases/phase-3.md)
+- Canonical `HolisticLandmarks` / frame extraction results  
+- MediaPipe adapters isolated (`signverse.perception.mediapipe`); synthetic backend for CI  
+- CLI: `signverse perception …`  
+- Docs: [`docs/perception/`](docs/perception/README.md) · report: [`docs/phases/phase-4.md`](docs/phases/phase-4.md)
 
-Phases **0–2** remain the foundation (package, datasets, annotations). **No** MediaPipe landmarks or training yet.
+Phases **0–3** remain (foundation, datasets, annotations, video). **No** feature engineering, sequences, or training yet.
 
 ```bash
+python -m signverse perception info
+python -m signverse perception extract -o landmarks.json -n 5 -b synthetic
 python -m signverse video list
-python -m signverse video metadata path/to/clip.mp4 --synthetic-frames 30
-python -m signverse annotations list
-python -m signverse datasets list
 ```
 
 ---
@@ -97,6 +96,7 @@ See **Part IV** of [`idea.md`](idea.md) for the canonical tree. High level:
 | [`docs/datasets/`](docs/datasets/) | Dataset management docs |
 | [`docs/annotations/`](docs/annotations/) | Canonical annotation layer |
 | [`docs/video/`](docs/video/) | Video infrastructure layer |
+| [`docs/perception/`](docs/perception/) | Landmark perception layer |
 | [`docs/phases/`](docs/phases/) | Phase reports |
 | [`CHANGELOG.md`](CHANGELOG.md) | Release notes |
 | [`.cursor/SKILLS.md`](.cursor/SKILLS.md) | Cursor agent entry point |

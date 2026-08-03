@@ -32,7 +32,8 @@
 | 1 | [phase-1.md](phase-1.md) | Complete |
 | 2 | [phase-2.md](phase-2.md) | Complete |
 | 3 | [phase-3.md](phase-3.md) | Complete |
-| 4–19 | Create `phase-N.md` when started | Pending |
+| 4 | [phase-4.md](phase-4.md) | Complete |
+| 5–19 | Create `phase-N.md` when started | Pending |
 
 ---
 

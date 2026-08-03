@@ -90,7 +90,9 @@ See `idea.md` §14 / §41. High-signal roots:
 | `src/signverse/data/` | Dataset registry / validation / download framework (Phase 1) |
 | `src/signverse/annotations/` | Canonical annotation models + adapters (Phase 2) |
 | `src/signverse/video/` | Video read / validate / stream / cache infrastructure (Phase 3) |
+| `src/signverse/perception/` | Landmark perception; MediaPipe isolated (Phase 4) |
 | `configs/datasets/` | Per-dataset YAML configs |
+| `configs/perception/` | Perception extraction defaults |
 | `apps/api` | API process |
 | `apps/web` | React client (later phases) |
 | `configs/` | YAML configuration |

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "signverse"
-version = "0.4.0"
+version = "0.5.0"
 description = "SignVerse AI — Real-Time Continuous Sign Language Transcription Platform"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -51,8 +51,12 @@ api = [
 video = [
   "av>=12.0",
 ]
+perception = [
+  "mediapipe>=0.10",
+  "numpy>=1.26",
+]
 all = [
-  "signverse[dev,api,video]",
+  "signverse[dev,api,video,perception]",
 ]
 
 [project.scripts]

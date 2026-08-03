@@ -58,6 +58,7 @@
 | [phases/phase-1.md](phases/phase-1.md) | Phase 1 Dataset Foundation evidence |
 | [phases/phase-2.md](phases/phase-2.md) | Phase 2 Annotation Layer evidence |
 | [phases/phase-3.md](phases/phase-3.md) | Phase 3 Video Infrastructure evidence |
+| [phases/phase-4.md](phases/phase-4.md) | Phase 4 Perception Layer evidence |
 
 ### Datasets
 
@@ -95,6 +96,19 @@
 | [video/sampling.md](video/sampling.md) | Frame sampling |
 | [video/cache.md](video/cache.md) | Caching |
 | [video/registry.md](video/registry.md) | Registry / discovery / index |
+
+### Perception
+
+| Document | Description |
+|----------|-------------|
+| [perception/README.md](perception/README.md) | Perception layer index |
+| [perception/architecture.md](perception/architecture.md) | Layer design |
+| [perception/mediapipe.md](perception/mediapipe.md) | MediaPipe isolation |
+| [perception/models.md](perception/models.md) | Canonical landmarks |
+| [perception/validation.md](perception/validation.md) | Validator |
+| [perception/cache.md](perception/cache.md) | Cache |
+| [perception/registry.md](perception/registry.md) | Registry |
+| [perception/configuration.md](perception/configuration.md) | YAML config |
 
 ### Research
 
