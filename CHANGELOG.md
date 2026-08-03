@@ -2,6 +2,24 @@
 
 All notable changes to SignVerse AI are documented in this file.
 
+## [0.9.0] — 2026-08-04
+
+### Added
+
+- Phase 8 baseline RNN training platform: `signverse.models`
+  - Vanilla RNN classifier over `TemporalSequence` (no Bi-LSTM/Attention/CTC)
+  - Trainer, evaluator, predictor, checkpoints, metrics, callbacks, early stopping
+  - Optimizers (Adam/AdamW/SGD/RMSProp), schedulers, losses, exporters
+  - Pure-Python training backend for CI; optional PyTorch via `signverse[ml]`
+  - Config `configs/models/baseline_rnn.yaml`
+  - CLI: `signverse {train,evaluate,predict,export,model-info}`
+  - Docs: `docs/models/`, `docs/phases/phase-8.md`
+
+### Notes
+
+- Benchmarking baseline only — future architectures must beat these metrics.
+- Torch backend activates automatically when PyTorch is installed (`backend: auto`).
+
 ## [0.8.0] — 2026-08-04
 
 ### Added

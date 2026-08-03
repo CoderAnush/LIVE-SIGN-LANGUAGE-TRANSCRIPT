@@ -62,6 +62,7 @@
 | [phases/phase-5.md](phases/phase-5.md) | Phase 5 Geometry Engine evidence |
 | [phases/phase-6.md](phases/phase-6.md) | Phase 6 Feature Engineering evidence |
 | [phases/phase-7.md](phases/phase-7.md) | Phase 7 Temporal Sequence Engine evidence |
+| [phases/phase-8.md](phases/phase-8.md) | Phase 8 Baseline RNN evidence |
 
 ### Datasets
 
@@ -148,6 +149,16 @@
 | [sequences/padding.md](sequences/padding.md) | Padding and masks |
 | [sequences/batching.md](sequences/batching.md) | Mini-batching |
 | [sequences/validation.md](sequences/validation.md) | Validation |
+
+### Models
+
+| Document | Description |
+|----------|-------------|
+| [models/README.md](models/README.md) | Baseline RNN training platform |
+| [models/baseline-rnn.md](models/baseline-rnn.md) | Architecture |
+| [models/training.md](models/training.md) | Training loop |
+| [models/evaluation.md](models/evaluation.md) | Evaluation / predict |
+| [models/metrics.md](models/metrics.md) | Metrics |
 
 ### Research
 

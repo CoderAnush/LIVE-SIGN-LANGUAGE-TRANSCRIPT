@@ -1,0 +1,50 @@
+train:
+  schema_version: "1.0.0"
+  backend: auto
+  epochs: 5
+  batch_size: 8
+  grad_clip: 1.0
+  amp: false
+  seed: 42
+  device: cpu
+  checkpoint_dir: artifacts/checkpoints/baseline_rnn
+  save_every: 1
+  early_stopping_patience: 5
+  early_stopping_min_delta: 0.0
+  log_every: 1
+  num_workers: 0
+  model:
+    input_size: 8
+    hidden_size: 64
+    num_layers: 1
+    num_classes: 5
+    dropout: 0.1
+    nonlinearity: tanh
+    batch_first: true
+    bidirectional: false
+  optimizer:
+    name: adam
+    lr: 0.001
+    weight_decay: 0.0
+    momentum: 0.9
+  scheduler:
+    name: none
+    step_size: 10
+    gamma: 0.5
+    t_max: 50
+    min_lr: 0.000001
+    plateau_factor: 0.5
+    plateau_patience: 3
+  loss:
+    name: cross_entropy
+    label_smoothing: 0.0
+
+baseline_rnn:
+  input_size: 8
+  hidden_size: 64
+  num_layers: 1
+  num_classes: 5
+  dropout: 0.1
+  nonlinearity: tanh
+  batch_first: true
+  bidirectional: false

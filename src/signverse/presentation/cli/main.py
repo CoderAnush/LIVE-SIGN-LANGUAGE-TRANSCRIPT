@@ -13,6 +13,7 @@ from signverse.presentation.cli.features import features_app
 from signverse.presentation.cli.geometry import geometry_app
 from signverse.presentation.cli.perception import perception_app
 from signverse.presentation.cli.sequences import sequences_app
+from signverse.presentation.cli.train import register_train_commands
 from signverse.presentation.cli.video import video_app
 
 app = typer.Typer(
@@ -28,7 +29,7 @@ app.add_typer(perception_app, name="perception")
 app.add_typer(geometry_app, name="geometry")
 app.add_typer(features_app, name="features")
 app.add_typer(sequences_app, name="sequences")
-
+register_train_commands(app)
 
 @app.command("version")
 def version() -> None:
